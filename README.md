@@ -20,7 +20,7 @@ It demonstrates an end-to-end workflow using **BigQuery** + **Looker Studio** to
 ---
 
 ## 🖼️ Dashboard Preview
-![Loan Dashboard](assets/loan_dashboard.png)
+![Loan Dashboard](loan_dashboard.png.png)
 
 ---
 
